@@ -7,9 +7,21 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          react: ["react", "react-dom", "react-router-dom"],
-          three: ["three", "@react-three/fiber", "@react-three/drei"]
+        manualChunks(id) {
+          if (id.includes("node_modules/react/") || id.includes("node_modules/react-dom/")) {
+            return "react";
+          }
+          if (id.includes("node_modules/react-router-dom/")) {
+            return "react";
+          }
+          if (
+            id.includes("node_modules/three/") ||
+            id.includes("node_modules/@react-three/fiber/") ||
+            id.includes("node_modules/@react-three/drei/")
+          ) {
+            return "three";
+          }
+          return undefined;
         }
       }
     }
