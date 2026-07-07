@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <rect width="960" height="640" fill="#09070c"/>
+  <rect x="110" y="102" width="740" height="436" rx="28" fill="#191322" stroke="#efe2ff" stroke-opacity=".3"/>
+  <path d="M210 362C246 330 282 330 318 362C354 394 390 394 426 362C462 330 498 330 534 362C570 394 606 394 642 362C678 330 714 330 750 362" stroke="#efe2ff" stroke-width="10" stroke-linecap="round"/>
+  <text x="146" y="154" fill="#efe2ff" font-family="Aptos, Segoe UI, sans-serif" font-size="28">audio placeholder</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <rect width="960" height="640" fill="#08090e"/>
+  <rect x="108" y="96" width="744" height="448" rx="28" fill="#10131b" stroke="#dde8ff" stroke-opacity=".32"/>
+  <path d="M422 260L582 320L422 380V260Z" fill="#dde8ff" fill-opacity=".8"/>
+  <text x="142" y="148" fill="#dde8ff" font-family="Aptos, Segoe UI, sans-serif" font-size="28">video placeholder</text>
+</svg>

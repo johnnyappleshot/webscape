@@ -1,0 +1,349 @@
+{
+  "defaultTunnel": "home",
+  "tunnels": [
+    {
+      "id": "home",
+      "title": "Home",
+      "entryZ": 2,
+      "minZ": -20,
+      "maxZ": 3,
+      "endLabel": "Writing tunnel"
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "entryZ": 2,
+      "minZ": -20,
+      "maxZ": 3,
+      "endLabel": "Archive tunnel"
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "entryZ": 2,
+      "minZ": -18,
+      "maxZ": 3,
+      "endLabel": "Return home"
+    },
+    {
+      "id": "archive",
+      "title": "Archive",
+      "entryZ": 2,
+      "minZ": -18,
+      "maxZ": 3,
+      "endLabel": "Return home"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "essay-1",
+      "slug": "essay-one",
+      "title": "Essay One",
+      "kind": "page",
+      "summary": "A note on the tunnel as information structure.",
+      "contentPath": "artifacts/essay-1.html",
+      "tags": ["writing", "spatial"]
+    },
+    {
+      "id": "essay-2",
+      "slug": "essay-two",
+      "title": "Essay Two",
+      "kind": "page",
+      "summary": "Motion stays bounded, reversible, and quiet.",
+      "contentPath": "artifacts/essay-2.html",
+      "tags": ["writing", "motion"]
+    },
+    {
+      "id": "notebook-1",
+      "slug": "notebook-fragment-one",
+      "title": "Notebook Fragment One",
+      "kind": "page",
+      "summary": "Manifest data drives layout; staging remains separate.",
+      "contentPath": "artifacts/notebook-1.html",
+      "tags": ["notes", "architecture"]
+    },
+    {
+      "id": "notebook-2",
+      "slug": "notebook-fragment-two",
+      "title": "Notebook Fragment Two",
+      "kind": "page",
+      "summary": "The flat index and tunnel are parallel access modes.",
+      "contentPath": "artifacts/notebook-2.html",
+      "tags": ["notes", "fallback"]
+    },
+    {
+      "id": "project-1",
+      "slug": "spatial-archive-starter",
+      "title": "Spatial Archive Starter",
+      "kind": "project",
+      "summary": "Minimal static architecture for a tunnel archive.",
+      "contentPath": "artifacts/project-1.html",
+      "tags": ["project", "starter"]
+    },
+    {
+      "id": "project-2",
+      "slug": "surface-grammar",
+      "title": "Surface Grammar",
+      "kind": "project",
+      "summary": "A primitive card and frame language for the tunnel.",
+      "contentPath": "artifacts/project-2.html",
+      "tags": ["project", "design"]
+    },
+    {
+      "id": "index-card-1",
+      "slug": "index-card-one",
+      "title": "Index Card One",
+      "kind": "page",
+      "summary": "Keyboard focus and hover reveal the same labels.",
+      "contentPath": "artifacts/index-card-1.html",
+      "tags": ["card", "accessibility"]
+    },
+    {
+      "id": "index-card-2",
+      "slug": "index-card-two",
+      "title": "Index Card Two",
+      "kind": "page",
+      "summary": "End-plane surfaces act as anchors.",
+      "contentPath": "artifacts/index-card-2.html",
+      "tags": ["card", "layout"]
+    },
+    {
+      "id": "image-1",
+      "slug": "signal-window",
+      "title": "Signal Window",
+      "kind": "image",
+      "summary": "Window-like image pane for the home tunnel.",
+      "mediaPath": "media/images/signal-window.svg",
+      "tags": ["image", "window"]
+    },
+    {
+      "id": "image-2",
+      "slug": "field-map",
+      "title": "Field Map",
+      "kind": "image",
+      "summary": "Field map image for the archive tunnel.",
+      "mediaPath": "media/images/field-map.svg",
+      "tags": ["image", "map"]
+    },
+    {
+      "id": "video-1",
+      "slug": "video-placeholder",
+      "title": "Video Placeholder",
+      "kind": "video",
+      "summary": "Placeholder record for future motion studies.",
+      "posterPath": "placeholders/video-poster.svg",
+      "placeholder": true,
+      "tags": ["video", "placeholder"]
+    },
+    {
+      "id": "audio-1",
+      "slug": "audio-placeholder",
+      "title": "Audio Placeholder",
+      "kind": "audio",
+      "summary": "Placeholder record for future sound studies.",
+      "posterPath": "placeholders/audio-poster.svg",
+      "placeholder": true,
+      "tags": ["audio", "placeholder"]
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "home-essay-1",
+      "tunnel": "home",
+      "side": "left",
+      "z": -4,
+      "offset": 0.3,
+      "size": [1.7, 1.1],
+      "primitive": "text-slab",
+      "artifactId": "essay-1",
+      "label": "Essay One"
+    },
+    {
+      "id": "home-project-1",
+      "tunnel": "home",
+      "side": "right",
+      "z": -6.5,
+      "offset": -0.2,
+      "size": [1.9, 1.2],
+      "primitive": "window",
+      "artifactId": "project-1",
+      "label": "Spatial Archive Starter"
+    },
+    {
+      "id": "home-image-1",
+      "tunnel": "home",
+      "side": "top",
+      "z": -8.5,
+      "offset": -0.4,
+      "size": [1.8, 1.15],
+      "primitive": "image-pane",
+      "artifactId": "image-1",
+      "label": "Signal Window"
+    },
+    {
+      "id": "home-notebook-1",
+      "tunnel": "home",
+      "side": "bottom",
+      "z": -10.5,
+      "offset": 0.5,
+      "size": [1.6, 1.05],
+      "primitive": "card",
+      "artifactId": "notebook-1",
+      "label": "Notebook Fragment One"
+    },
+    {
+      "id": "home-project-portal",
+      "tunnel": "home",
+      "side": "right",
+      "z": -13,
+      "offset": 0.95,
+      "size": [1.5, 1],
+      "primitive": "portal",
+      "targetTunnel": "projects",
+      "label": "Projects"
+    },
+    {
+      "id": "home-end-writing",
+      "tunnel": "home",
+      "side": "end",
+      "z": -17,
+      "offset": 0,
+      "size": [2.2, 1.5],
+      "primitive": "portal",
+      "targetTunnel": "writing",
+      "label": "Enter Writing"
+    },
+    {
+      "id": "writing-essay-2",
+      "tunnel": "writing",
+      "side": "left",
+      "z": -4.5,
+      "offset": -0.1,
+      "size": [1.75, 1.1],
+      "primitive": "text-slab",
+      "artifactId": "essay-2",
+      "label": "Essay Two"
+    },
+    {
+      "id": "writing-card-1",
+      "tunnel": "writing",
+      "side": "right",
+      "z": -7,
+      "offset": 0.4,
+      "size": [1.5, 0.95],
+      "primitive": "card",
+      "artifactId": "index-card-1",
+      "label": "Index Card One"
+    },
+    {
+      "id": "writing-audio-1",
+      "tunnel": "writing",
+      "side": "top",
+      "z": -9.2,
+      "offset": 0.3,
+      "size": [1.8, 1.05],
+      "primitive": "tile",
+      "artifactId": "audio-1",
+      "label": "Audio Placeholder"
+    },
+    {
+      "id": "writing-archive-portal",
+      "tunnel": "writing",
+      "side": "bottom",
+      "z": -12,
+      "offset": -0.55,
+      "size": [1.6, 1],
+      "primitive": "portal",
+      "targetTunnel": "archive",
+      "label": "Archive"
+    },
+    {
+      "id": "writing-end-home",
+      "tunnel": "writing",
+      "side": "end",
+      "z": -16.5,
+      "offset": 0,
+      "size": [2.1, 1.4],
+      "primitive": "portal",
+      "targetTunnel": "home",
+      "label": "Return Home"
+    },
+    {
+      "id": "projects-project-2",
+      "tunnel": "projects",
+      "side": "left",
+      "z": -5,
+      "offset": 0.45,
+      "size": [1.85, 1.15],
+      "primitive": "window",
+      "artifactId": "project-2",
+      "label": "Surface Grammar"
+    },
+    {
+      "id": "projects-video-1",
+      "tunnel": "projects",
+      "side": "right",
+      "z": -8,
+      "offset": -0.35,
+      "size": [1.9, 1.1],
+      "primitive": "video-frame",
+      "artifactId": "video-1",
+      "label": "Video Placeholder"
+    },
+    {
+      "id": "projects-card-2",
+      "tunnel": "projects",
+      "side": "bottom",
+      "z": -10.5,
+      "offset": 0.3,
+      "size": [1.55, 1],
+      "primitive": "card",
+      "artifactId": "index-card-2",
+      "label": "Index Card Two"
+    },
+    {
+      "id": "projects-end-home",
+      "tunnel": "projects",
+      "side": "end",
+      "z": -15.5,
+      "offset": 0,
+      "size": [2.1, 1.35],
+      "primitive": "portal",
+      "targetTunnel": "home",
+      "label": "Return Home"
+    },
+    {
+      "id": "archive-notebook-2",
+      "tunnel": "archive",
+      "side": "left",
+      "z": -4.2,
+      "offset": -0.25,
+      "size": [1.65, 1.05],
+      "primitive": "text-slab",
+      "artifactId": "notebook-2",
+      "label": "Notebook Fragment Two"
+    },
+    {
+      "id": "archive-image-2",
+      "tunnel": "archive",
+      "side": "right",
+      "z": -7.5,
+      "offset": 0.2,
+      "size": [1.9, 1.2],
+      "primitive": "image-pane",
+      "artifactId": "image-2",
+      "label": "Field Map"
+    },
+    {
+      "id": "archive-end-home",
+      "tunnel": "archive",
+      "side": "end",
+      "z": -14.5,
+      "offset": 0,
+      "size": [2.15, 1.35],
+      "primitive": "portal",
+      "targetTunnel": "home",
+      "label": "Return Home"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  --bg: #05060a;
+  --bg-elevated: rgba(12, 15, 24, 0.92);
+  --bg-panel: rgba(20, 24, 36, 0.86);
+  --ink: #edf2ff;
+  --ink-soft: rgba(237, 242, 255, 0.72);
+  --line: rgba(223, 234, 255, 0.18);
+  --line-strong: rgba(223, 234, 255, 0.42);
+  --accent: #d4e7ff;
+  --accent-warm: #f1e5ff;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+  --font-body: "Aptos", "Segoe UI Variable", "Trebuchet MS", sans-serif;
+  --font-display: "Iowan Old Style", "Book Antiqua", "Palatino Linotype", serif;
+  --font-mono: "Cascadia Mono", "Consolas", monospace;
+  --radius: 22px;
+  --radius-small: 12px;
+  --transition-fast: 180ms ease;
+  --transition-slow: 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(58, 72, 102, 0.18), transparent 26%),
+    radial-gradient(circle at bottom, rgba(77, 59, 93, 0.14), transparent 28%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+body {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
